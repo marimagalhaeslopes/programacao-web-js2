@@ -1,9 +1,6 @@
 let paises = [];
 
-paises.push("Brasil");
-paises.push("Argentina");
-paises.push("Uruguai");
-paises.push("Paraguai");
-paises.push("Colômbia");
+
+paises.push("Brasil", "Argentina", "Uruguai", "Paraguai", "Colômbia");
 
 console.log(paises);
